@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="Imagens/Icon.png" type="image/png">
+    <link rel="stylesheet" href="style.css" type="text/css">
+    <title>How To Design</title>
+</head>
+<body>
+    <header class="site-header">
+        <button class="back" id="backButton">
+            <img src="Imagens/Seta Voltar.png" alt="Seta de voltar" class="backButtonIcon">
+        </button>
+        <a href="index.html" class="linkLogo"><img src="Imagens/Logo.png" alt="The Designers Team (Logo)" class="headerLogo"></a>
+    </header>
+
+    <main class="corpo-principal">
+        <div class="corpo-botoes reveal">
+            <div>
+                <h1>EU SOU:</h1>
+            </div>
+            <div>
+                <button class="botao-nivel" data-target="iniciante">
+                    <span class="botao-conteudo">Iniciante</span>
+                </button>
+                <button class="botao-nivel" data-target="amador">
+                    <span class="botao-conteudo">Amador</span>
+                </button>
+                <button class="botao-nivel" data-target="experiente">
+                    <span class="botao-conteudo">Experiente</span>
+                </button>
+            </div>
+        </div>
+
+        <div class="sobreNos reveal conteudo">
+            <h1>Sobre nós</h1>
+            <p style="width: 500px; position: relative; left: 50vw; transform: translateX(-50%);">
+                Nós somos uma equipe de desenvolvedores e alunos da instituição UNIPAR. Visamos instruir interessados na área a buscarem conhecimento e, sabendo que é difícil achar um material para guiá-lo, elaboramos este site. Esperamos que você aproveite e aprenda pelo menos um pouco com a gente.
+                <br><br>The Designers Team<br>"Crafted with creativity, coded with passion"
+            </p>
+        </div>
+
+        <div class="corpo_conceitos reveal">
+            <div>
+                <h3 style="text-align: center;" class="titulo-conceito titulo-aqua">UX vs UI</h3>
+                <p><b style="color: aqua;">UX (User Experience)</b> é a sensação que você tem ao usar um site ou aplicativo. Se ele é fácil, rápido e agradável, a UX é boa. Se ele é confuso, lento e frustrante, a UX é ruim.</p>
+                <p><b style="color: aqua;">UI (User Interface)</b> é o que o usuário vê e toca, é a parte visual do site, como as cores, os botões, os ícones e a forma como o conteúdo está organizado. Então, ela é a "cara" do projeto.</p>
+            </div>
+            <br><br><br>
+
+            <div>
+                <h3 style="text-align: center;" class="titulo-conceito titulo-violet">Princípios básicos de usabilidade</h3>
+                <ul>
+                    <li><b style="color: violet;">Fácil de aprender:</b> Você não precisa de um manual para aprender a usar.</li>
+                    <li><b style="color: violet;">Eficiência:</b> Você realiza tarefas sem esforço.</li>
+                    <li><b style="color: violet;">Satisfação:</b> Você gosta de usar o sistema.</li>
+                    <li><b style="color: violet;">Tolerância a erros:</b> O sistema não quebra quando ocorre um erro.</li>
+                </ul>
+            </div>
+            <br><br><br>
+
+            <div>
+                <h3 style="text-align: center;" class="titulo-conceito titulo-aqua">Psicologia do design</h3>
+                <ul>
+                    <li><b style="color: aqua;">Cores:</b> Elas impactam significativamente na sua percepção, podendo fazer você clicar ou não em algo.</li>
+                    <li><b style="color: aqua;">Leis de Fitts e Hick:</b> São conjuntos de técnicas para manipular a sua percepção da página.</li>
+                    <li><b style="color: aqua;">Affordance:</b> É a capacidade de um objeto de mostrar ao usuário como ele pode ser usado, sem que ninguém precise explicar.</li>
+                </ul>
+            </div>
+            <br><br><br>
+
+            <div class="cores_circulo">
+                <img id="imagem" src="Imagens/circulo-cromatico.png" alt="Círculo Cromático" style="display: none;">
+                <canvas id="canvas" width="250" height="250" style="margin: 0px 40px 20px 40px;"></canvas>
+                <div>
+                    <div id="cor">Cor:</div>
+                    <div id="ds_cor">Descrição:<div id="ds_cor_text" style="font-weight: normal; font-size: 17px;"></div></div>
+                </div>
+            </div>
+        </div>
+
+       <div id="iniciante" class="conteudo">
+    
+    <div class="context-grid reveal">
+        
+        <div class="grid-titulo">
+            <p>Iniciante</p>
+        </div>
+
+        <div class="grid-imagem">
+            <div class="img-1">
+                <img src="Imagens/Level/Iniciante/img-Iniciante.png" alt="Imagem de site para nível Iniciante">
+            </div>
+        </div>
+
+        <div class="grid-intro">
+            <p>Vamos falar sobre o que você não deve fazer e o que pode fazer para melhorar a aparência!</p>
+        </div>
+
+        <div class="grid-conteudo">
+            
+            <div class="secao-texto">
+                <h3 style="color: white;">Principais Erros</h3>
+                <ul>
+                    <li>Pouco contraste entre cor de fundo e texto. <br>Por exemplo: <div class="textoExemploIniciante1">Texto cinza claro em fundo branco.</div></li>
+                    <li>Muitos botões e links na mesma tela. <br>Por exemplo: <button class="botaoExemploIniciante1" title="Não sei o que faz :(">Clique aqui!</button><button class="botaoExemploIniciante1" title="Não sei o que faz :(">Clique aqui!</button><button class="botaoExemploIniciante1" title="Não sei o que faz :(">Clique aqui!</button></li>
+                    <li>Ícones que não parecem clicáveis. <br>Por exemplo: Você percebeu que a logo do site é clicável?</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">O que posso melhorar?</h3>
+                <ul>
+                    <li>Poucos botões, e que sejam grandes e explícitos! <br>Por exemplo: <button class="botaoExemploIniciante2">Comprar!</button></li>
+                    <li>Evite o uso de cores muito vivas e priorize cores semelhantes. <br>Por exemplo: <div style="display: inline-block; background-image: linear-gradient(90deg, yellow 30%, green); white-space: pre;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</div> e não <div style="display: inline-block; background-image: linear-gradient(90deg, blue 15%, yellow, rgb(247, 25, 255) 90%); white-space: pre;"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</div>.</li>
+                    <li>Mensagens claras quando algo dá errado. <br>Por exemplo: <button class="botaoExemploIniciante3" onclick="alert('Erro após clique!')">Clique!</button></li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Tipografia</h3>
+                <ul>
+                    <li>Escolha fontes legíveis, como Arial ou Roboto.</li>
+                    <li>Evite usar muitas fontes diferentes.</li>
+                    <li>Mantenha um bom contraste entre o texto e o fundo.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Alinhamento e espaçamento</h3>
+                <ul>
+                    <li>Mantenha os elementos alinhados.</li>
+                    <li>Espaços entre seções ajudam o usuário a entender melhor o conteúdo.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Testes e feedback</h3>
+                <ul>
+                    <li>Mostre seu site para amigos ou colegas e veja se eles entendem o propósito rapidamente.</li>
+                    <li>Observe onde há confusão, isso mostra o que precisa melhorar.</li>
+                </ul>
+            </div>
+
+        </div> </div> </div>
+
+        <div id="amador" class="conteudo">
+    <div class="context-grid reveal">
+        
+        <div class="grid-titulo">
+            <p>Amador</p>
+        </div>
+
+        <div class="grid-imagem">
+            <div class="img-2">
+                <img src="Imagens/Level/Amador/img-Amador.png" alt="Imagem de site para nível Amador">
+            </div>
+        </div>
+
+        <div class="grid-intro">
+            <p>Você já entende o básico, agora vamos explorar conceitos mais avançados de design!</p>
+        </div>
+
+        <div class="grid-conteudo">
+            
+            <div class="secao-texto">
+                <h3 style="color: white;">Principais Erros</h3>
+                <ul>
+                    <li>Por mais bobo que seja, muita gente continua usando muitas fontes. <br><div style="display: flex; white-space: pre;">Por exemplo: <div style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">isso </div><div style="font-family: fantasy;">é </div><div style="font-family: Verdana, Geneva, Tahoma, sans-serif;">difícil </div><div style="font-family: cursive;">de </div><div style="font-family: monospace;">ler</div>.</div></li>
+                    <li>Falta de hierarquia visual. <br>Por exemplo: <br><button class="botaoExemploIniciante1" style="transform: scale(1.3); margin: 0 10px;">Clique aqui!</button><button class="botaoExemploIniciante1" style="transform: scale(1.1); margin: 0 15px;">Clique aqui!</button><button class="botaoExemploIniciante1" style="transform: scale(1.6); margin: 10px 20px;">Clique aqui!</button><br>Os botões devem ter tamanhos consistentes ou uma clara prioridade visual.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">O que posso melhorar?</h3>
+                <ul>
+                    <li>Entendimento de conceitos de UX. <br>Por exemplo: Princípios de Gestalt, como o da proximidade e similaridade.<br><div style="display: flex; white-space: pre; margin-top: 5px;"><div style="background-color: blue; border-radius: 100%; margin: 0 10px;"> &nbsp; &nbsp;</div><div style="background-color: blue; border-radius: 100%; margin: 0 10px;"> &nbsp; &nbsp;</div><div style="background-color: blue; border-radius: 100%; margin: 0 10px;"> &nbsp; &nbsp;</div><div style="background-color: blue; border-radius: 100%; margin: 0 10px;"> &nbsp; &nbsp;</div><div style="background-color: blue; border-radius: 100%; margin: 0 10px;"> &nbsp; &nbsp;</div></div></li>
+                    <li>Uso de paletas de cores. <br><div style="display: flex; white-space: pre;">Por exemplo: <div style="background-color: yellow;"> &nbsp; &nbsp;</div><div> </div><div style="background-color: orange;"> &nbsp; &nbsp;</div><div> </div><div style="background-color: orangered;"> &nbsp; &nbsp;</div><div> </div><div style="background-color: red;"> &nbsp; &nbsp;</div></div></li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Layout e Grid</h3>
+                <ul>
+                    <li>Utilize grids para distribuir elementos.</li>
+                    <li>Isso ajuda a manter harmonia e equilíbrio no design.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Acessibilidade</h3>
+                <ul>
+                    <li>Use textos alternativos em imagens (atributo <code>alt</code>).</li>
+                    <li>Garanta contraste suficiente para leitura em telas claras e escuras.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Microinterações</h3>
+                <ul>
+                    <li>Pequenas animações ajudam a guiar o usuário (ex: botão mudando de cor ao clicar).</li>
+                    <li>Essas modificações melhoram a experiência do usuário.</li>
+                </ul>
+            </div>
+
+        </div> </div> </div>
+
+        <div id="experiente" class="conteudo">
+    <div class="context-grid reveal">
+        
+        <div class="grid-titulo">
+            <p>Experiente</p>
+        </div>
+
+        <div class="grid-imagem">
+            <div class="img-3">
+                <img src="Imagens/Level/Experiente/img-Experiente.png" alt="Imagem de site para nível Experiente">
+            </div>
+        </div>
+
+        <div class="grid-intro">
+            <p>Agora vamos elevar a dificuldade e pensar em design estratégico e no comportamento do usuário.</p>
+        </div>
+
+        <div class="grid-conteudo">
+            
+            <div class="secao-texto">
+                <h3 style="color: white;">Design centrado no usuário</h3>
+                <ul>
+                    <li>Entenda as dores e objetivos do seu público.</li>
+                    <li>Desenhe soluções com base em pesquisas e testes de usabilidade.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Protótipos e testes A/B</h3>
+                <ul>
+                    <li>Crie protótipos interativos (ex: Figma, XD) e teste com usuários reais.</li>
+                    <li>Use testes A/B para comparar duas versões de uma mesma página.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Design System</h3>
+                <ul>
+                    <li>Crie um conjunto de componentes reutilizáveis (botões, cores, tipografia).</li>
+                    <li>Isso garante consistência visual e agilidade no desenvolvimento.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Análise de comportamento</h3>
+                <ul>
+                    <li>Ferramentas como Hotjar e Google Analytics ajudam a entender onde o usuário clica ou abandona o site.</li>
+                    <li>Use esses dados para melhorar continuamente o design.</li>
+                </ul>
+            </div>
+
+            <div class="secao-texto">
+                <h3 style="color: white;">Tendências e Inovação</h3>
+                <ul>
+                    <li>Explore novos conceitos como Design Emocional, Dark Mode e IA aplicada à personalização.</li>
+                    <li>Mantenha-se atualizado com comunidades e eventos de design.</li>
+                </ul>
+            </div>
+
+        </div> </div> </div>
+    </main>
+    <footer>
+        <p>© 2025 The Designers Team. <button class="aboutUs">Sobre nós.</button></p>
+        <p>"Crafted with creativity, coded with passion"</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
